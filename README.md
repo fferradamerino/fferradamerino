@@ -1,5 +1,5 @@
 <h1 align="center">Hola, soy Fabián Ferrada Merino</h1>
-<h3 align="center">Un entusiasta del desarrollo backend de Chile, Ñuble.</h3>
+<h3 align="center">Un entusiasta del desarrollo backend de Chillán, Ñuble.</h3>
 
 - 🔭 Actualmente estoy trabajando en [Sistema de Postulación de Becas](https://github.com/fferradamerino/sistemabecas)
 
